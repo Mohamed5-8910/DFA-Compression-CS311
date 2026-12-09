@@ -1,0 +1,13 @@
+test_all_short_words (test_dfa.CompressionTests.test_all_short_words) ... ok
+test_disjoint_rows (test_dfa.CompressionTests.test_disjoint_rows) ... ok
+test_example (test_dfa.CompressionTests.test_example) ... ok
+test_invalid_table (test_dfa.CompressionTests.test_invalid_table) ... ok
+test_nonzero_start (test_dfa.CompressionTests.test_nonzero_start) ... ok
+test_random_tables (test_dfa.CompressionTests.test_random_tables) ... ok
+test_single_state (test_dfa.CompressionTests.test_single_state) ... ok
+test_sparse_reproducible (test_dfa.CompressionTests.test_sparse_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK

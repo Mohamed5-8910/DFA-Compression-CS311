@@ -1,0 +1,15 @@
+Original table: [{'a': 1, 'b': 2, 'c': 2, 'd': 0}, {'a': 1, 'b': 2, 'c': 2, 'd': 1}, {'a': 1, 'b': 2, 'c': 2, 'd': 2}]
+Dense rows: [{'a': 1, 'b': 2, 'c': 2, 'd': 0}, {'d': 1}, {'d': 2}] defaults: {1: 0, 2: 0} size: 8 equivalent: True
+'' False False
+'a' False False
+'b' True True
+'ad' False False
+'abc' True True
+'dddd' False False
+Sparse rows: [{'a': 1, 'b': 2, 'c': 2, 'd': 0}, {'d': 1}, {'d': 2}] defaults: {1: 0, 2: 0} size: 8 equivalent: True
+'' False False
+'a' False False
+'b' True True
+'ad' False False
+'abc' True True
+'dddd' False False
